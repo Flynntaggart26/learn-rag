@@ -3,7 +3,7 @@
 # Retrieval-Augmented Generation
 ### A visual, practical guide to building systems that retrieve before they answer
 
-[![Guide](https://img.shields.io/badge/guide-learning_resource-2563EB?style=for-the-badge)](GUİDE.md)
+[![Guide](https://img.shields.io/badge/guide-learning_resource-2563EB?style=for-the-badge)](GUIDE.md)
 [![References](https://img.shields.io/badge/references-SOURCE.md-0F766E?style=for-the-badge)](SOURCE.md)
 [![Changelog](https://img.shields.io/badge/changelog-view-475569?style=for-the-badge)](CHANGELOG.md)
 
@@ -208,10 +208,10 @@ Keep retrieval metrics separate from answer-quality metrics. Review representati
 <details>
 <summary><strong>Path A — I am new to RAG</strong></summary>
 
-1. Read the [RAG overview](https://python.langchain.com/docs/tutorials/rag/) in the reference list.
+1. Read the [RAG overview](https://developers.llamaindex.ai/python/framework/understanding/rag/) in the reference list.
 2. Learn the roles of document loading, chunking, embeddings, indexes, retrieval, and generation.
 3. Draw the pipeline for a small document collection.
-4. Use the [main guide](GUİDE.md) to review practical design choices.
+4. Use the [main guide](GUIDE.md) to review practical design choices.
 5. Finish by writing down one failure mode for each pipeline stage.
 
 </details>
@@ -259,16 +259,14 @@ The system should communicate that limitation, ask a useful follow-up, or point 
 
 ## References and project files
 
-The repository's [`SOURCE.md`](SOURCE.md) groups documentation, research, video tutorials, example repositories, and tools. It records a verification date of **September 2, 2026**; links and product details may have changed since that review. Check upstream sources directly before relying on them.
+The repository's [`SOURCE.md`](SOURCE.md) lists the original paper, documentation, and selected tools. Selected provider and research pages were checked on **December 30, 2026**; product details may change. Check upstream sources directly before relying on them.
 
 | File | Purpose |
 |---|---|
-| [`GUİDE.md`](GUİDE.md) | Main long-form guide |
+| [`GUIDE.md`](GUIDE.md) | Main long-form guide |
 | [`SOURCE.md`](SOURCE.md) | Curated sources and references |
 | [`CHANGELOG.md`](CHANGELOG.md) | Change history |
-| [`LICENSE (MIT License).md`](LICENSE%20%28MIT%20License%29.md) | License file currently present in the repository |
-
-> **Portability note:** the guide filename contains the Turkish dotted capital `İ` (`GUİDE.md`). A conventional `GUIDE.md` filename would be easier to use across platforms and tools. The license filename is also nonstandard; a root-level file named `LICENSE` is more readily recognized by repository tooling.
+| [`LICENSE`](LICENSE) | MIT license for repository materials |
 
 ## Scope, limitations, and contributing
 
@@ -278,7 +276,7 @@ Contributions that improve clarity, correct technical details, or add useful pri
 
 ## License
 
-See [`LICENSE (MIT License).md`](LICENSE%20%28MIT%20License%29.md) for the license included with the project.
+Repository materials are available under the [MIT License](LICENSE). Linked third-party resources have their own terms.
 
 ---
 
